@@ -13,7 +13,9 @@
       "Bash(node mobile-nav.mjs)",
       "Bash(node debug.mjs)",
       "Bash(node debug2.mjs)",
-      "Bash(pkill -f \"http.server 8936\")"
+      "Bash(pkill -f \"http.server 8936\")",
+      "Bash(node form-check.mjs)",
+      "Bash(pkill -f \"http.server 8937\")"
     ]
   }
 }
