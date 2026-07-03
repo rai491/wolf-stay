@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/rockydiana/Downloads/wolf stay2/assets\")",
+      "Bash(cp \"/Users/rockydiana/Downloads/wolfstay-logo.png\" \"/Users/rockydiana/Downloads/wolf stay2/assets/logo.png\")",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(node shot.mjs)",
+      "Bash(pkill -f \"http.server 8934\")",
+      "Bash(node shot2.mjs)",
+      "Bash(pkill -f \"http.server 8935\")",
+      "Bash(node mobile-nav.mjs)",
+      "Bash(node debug.mjs)",
+      "Bash(node debug2.mjs)",
+      "Bash(pkill -f \"http.server 8936\")"
+    ]
+  }
+}

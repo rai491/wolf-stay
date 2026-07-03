@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hands-off Airbnb management for US landlords | Silver Wolf (Clone)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#main" class="visually-hidden">Skip to main content</a>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><img src="assets/logo.png" alt="Silver Wolf Stays" class="logo-img"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#management">Management</a>
+      <div class="dropdown" id="locDropdown">
+        <span onclick="document.getElementById('locDropdown').classList.toggle('open')">Locations ▾</span>
+        <div class="dropdown-menu">
+          <a href="#locations">New York &amp; Tri-State</a>
+          <a href="#locations">West Coast</a>
+          <a href="#locations">Major cities</a>
+          <hr>
+          <a href="#locations">View all locations →</a>
+        </div>
+      </div>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#home-review">Property Income Review</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#home-review" class="btn btn-outline">Property Income Review</a>
+      <a href="#properties" class="btn btn-primary">Book a Stay</a>
+      <button class="burger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">Short-let management · US</div>
+          <h1>Airbnb management for landlords who want the income, not the inbox.</h1>
+          <div class="tagline">Managed like an asset. Hosted like a home.</div>
+          <p class="lede">We take care of pricing, guest communication, cleaning, maintenance and reporting for well-suited short-let and serviced properties across selected US locations.</p>
+          <div class="hero-ctas">
+            <a href="#management" class="btn btn-primary">See how management works →</a>
+          </div>
+          <p class="hero-secondary-link" style="margin-top:20px;">Here to book a stay? <a href="#properties">Browse our properties</a></p>
+        </div>
+        <div class="hero-image">
+          <img src="https://hostahome.com/assets/hero-interior-C6ctqwec.webp" alt="Bright US home interior with sofa, tall windows and soft natural light">
+        </div>
+      </div>
+
+      <!-- Property review card -->
+      <div class="review-card" id="home-review">
+        <div>
+          <div class="eyebrow">Property Income Review</div>
+          <h2>Start with a proper look at the property.</h2>
+          <p style="color:#D8D2C0;">Tell us the basics and we'll review honestly whether short-let makes sense for it.</p>
+        </div>
+        <form class="form-box" onsubmit="event.preventDefault(); alert('Thanks — this is a demo form. Wire it up to your backend or a form service.');">
+          <div class="form-row">
+            <label for="postcode">ZIP code or area</label>
+            <input id="postcode" type="text" placeholder="e.g. 10001">
+          </div>
+          <div class="form-row">
+            <label for="ptype">Property type</label>
+            <select id="ptype">
+              <option>Select property type</option>
+              <option>Apartment</option>
+              <option>House</option>
+              <option>Studio</option>
+              <option>Maisonette</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="beds">Bedrooms</label>
+            <select id="beds">
+              <option>Bedrooms</option>
+              <option>Studio</option>
+              <option>1 bedroom</option>
+              <option>2 bedrooms</option>
+              <option>3 bedrooms</option>
+              <option>4 bedrooms</option>
+              <option>5+ bedrooms</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" type="submit">Request a property review →</button>
+          <p class="form-note">No instant promises. We'll review the property properly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RATINGS -->
+  <section id="ratings">
+    <div class="wrap">
+      <div class="eyebrow">Rated by real guests</div>
+      <h2 style="max-width:16ch;">Two platforms. Two honest scores.</h2>
+
+      <div class="ratings-top">
+        <div class="score-pair">
+          <div class="score">
+            <div class="plat">Airbnb · Guest Favourite</div>
+            <div class="num">4.87<small>/5</small></div>
+          </div>
+          <div class="score">
+            <div class="plat">Google</div>
+            <div class="num">5.0<small>/5</small></div>
+          </div>
+        </div>
+        <p style="max-width:30ch;color:var(--ink-soft);margin:0;">250+ reviews across Airbnb and Google.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-item">Pricing handled</div>
+        <div class="feature-item">Guests handled</div>
+        <div class="feature-item">Cleaning handled</div>
+        <div class="feature-item">Maintenance handled</div>
+        <div class="feature-item">Reporting handled</div>
+        <div class="feature-item">Fully managed across the US</div>
+      </div>
+
+      <div class="tag-row">
+        <span class="tag">New York</span><span class="tag">Los Angeles</span><span class="tag">Austin</span>
+        <span class="tag">Nashville</span><span class="tag">Miami</span><span class="tag">Denver</span><span class="tag">Charleston</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISTRIBUTION -->
+  <section id="distribution" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">Distribution</div>
+      <h2 style="max-width:20ch;">Listed on 14+ booking platforms. One central calendar.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">Including the platforms below, synced through a single central calendar so double bookings can't happen — plus specialist channels for contractor and corporate stays.</p>
+      <div class="platform-strip">
+        <div class="platform-chip">Airbnb</div>
+        <div class="platform-chip">Booking.com</div>
+        <div class="platform-chip">Vrbo</div>
+        <div class="platform-chip">Expedia</div>
+        <div class="platform-chip">Google</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY MANAGEMENT MATTERS -->
+  <section id="why">
+    <div class="wrap">
+      <div class="live-op">
+        <div>
+          <div class="eyebrow">Why management matters</div>
+          <h2>Short-let can earn well. The operation is the hard part.</h2>
+          <p style="color:var(--ink-soft);">A property can look perfect on paper and still underperform if the day-to-day operation is weak. Pricing shifts, guests message at all hours, cleaners need coordinating, reviews matter, and small maintenance issues get expensive fast if nobody's watching.</p>
+        </div>
+        <div>
+          <div class="eyebrow">Operating risk · monitored daily</div>
+          <ul class="live-list">
+            <li><span class="live-num">01</span>Pricing moves day to day</li>
+            <li><span class="live-num">02</span>Guests message around the clock</li>
+            <li><span class="live-num">03</span>Cleaners need managing</li>
+            <li><span class="live-num">04</span>Reviews matter more than owners expect</li>
+            <li><span class="live-num">05</span>Maintenance doesn't wait</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE HANDLE -->
+  <section id="management" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">What we handle</div>
+      <h2 style="max-width:22ch;">The whole operation, not just the listing.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">Pricing is the anchor. Everything else is what makes that pricing actually achievable.</p>
+
+      <div class="handle-grid">
+        <div class="handle-card anchor">
+          <h3>We price it to demand</h3>
+          <p>Rates move with seasonality, lead time and local demand — never a set-and-forget number.</p>
+          <div class="chip-row"><span class="chip">Daily review</span><span class="chip">Gap fill</span></div>
+        </div>
+        <div class="handle-card">
+          <h3>We list it properly</h3>
+          <p>Listing copy, structure and presentation written for the right guest, not just the algorithm.</p>
+          <div class="chip-row"><span class="chip">Airbnb</span><span class="chip">Booking.com</span></div>
+        </div>
+        <div class="handle-card">
+          <h3>We answer every guest</h3>
+          <p>Enquiries, check-in details and stay support handled, so the inbox stops being yours.</p>
+          <div class="chip-row"><span class="chip">7 days a week</span></div>
+        </div>
+        <div class="handle-card">
+          <h3>We turn it around</h3>
+          <p>Cleaning, linen and guest-readiness coordinated between every single stay.</p>
+          <div class="chip-row"><span class="chip">Turnover standard</span></div>
+        </div>
+        <div class="handle-card">
+          <h3>We handle what breaks</h3>
+          <p>Small issues get tracked and fixed early, before they turn into expensive ones.</p>
+          <div class="chip-row"><span class="chip">Issue tracking</span></div>
+        </div>
+        <div class="handle-card">
+          <h3>You see everything</h3>
+          <p>Clear reporting on bookings, performance and the practical side of the operation.</p>
+          <div class="chip-row"><span class="chip">Owner view</span></div>
+        </div>
+      </div>
+
+      <div class="pricing-teaser" id="pricing">
+        <div>
+          <h3>Honest pricing, in writing.</h3>
+          <p>From 15% of booking revenue. No hidden fees added. No long lock-in.</p>
+        </div>
+        <a href="#pricing" class="btn btn-primary">See full pricing →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats">
+    <div class="wrap">
+      <div class="eyebrow">By the numbers</div>
+      <h2 style="max-width:20ch;">Process facts. Not income promises.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">The shape of how we work — honest, operational, repeatable, never inflated.</p>
+      <div class="stats-grid">
+        <div class="stat"><div class="num">5</div><div class="label">Step setup — review, prepare, launch, manage, report</div></div>
+        <div class="stat"><div class="num">6</div><div class="label">Review checks before any range or number leaves our desk</div></div>
+        <div class="stat"><div class="num">7</div><div class="label">Guest cover — enquiries and stay support, days a week</div></div>
+        <div class="stat"><div class="num">14+</div><div class="label">Booking platforms — Airbnb, Booking.com, Vrbo, Expedia and more</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIX CHECKS -->
+  <section style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">What we review before we quote</div>
+      <h2 style="max-width:20ch;">Six honest checks before any numbers leave our desk.</h2>
+
+      <div class="checks">
+        <div class="check-item">
+          <div class="check-num">01</div>
+          <div><h4>Location &amp; guest demand</h4><div class="check-label">What we look at</div><p>Who actually stays in this ZIP code — business, leisure, contractor or family — and how steady that demand is across the year.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't pretend a quiet street has city-centre demand.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="check-num">02</div>
+          <div><h4>Property type, layout &amp; condition</h4><div class="check-label">What we look at</div><p>Layout, sleeping configuration, workspace, kitchen, outdoor space and the practical condition guests actually grade you on.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't list a property that isn't ready to host well.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="check-num">03</div>
+          <div><h4>Comparable listings</h4><div class="check-label">What we look at</div><p>What similar properties nearby are doing on price, occupancy and presentation.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't benchmark against listings that aren't honestly comparable.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="check-num">04</div>
+          <div><h4>Seasonality &amp; stay patterns</h4><div class="check-label">What we look at</div><p>Likely length of stay, weekday vs weekend mix, peak windows and quieter months.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't annualise a single peak month.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="check-num">05</div>
+          <div><h4>Building, lease &amp; local rules</h4><div class="check-label">What we look at</div><p>Lease, HOA, mortgage, insurance, building rules and local zoning position, where relevant.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't run a property where short-let is restricted or unclear.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="check-num">06</div>
+          <div><h4>Running costs &amp; operational fit</h4><div class="check-label">What we look at</div><p>Cleaning, linen, utilities, consumables and the operating shape a property needs to work.</p></div>
+          <div><div class="check-label">What we won't promise</div><p>We won't quote income without setting the real costs alongside it.</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:50px;">
+        <div>
+          <div class="eyebrow" style="color:#D9C79C;">Property review</div>
+          <h3>We'll be straight with you before either side commits.</h3>
+          <p>Share the basics — ZIP code, type, bedrooms — and we'll tell you honestly whether short-let fits.</p>
+        </div>
+        <a href="#home-review" class="btn btn-primary">Request a property review</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section id="trust">
+    <div class="wrap">
+      <div class="eyebrow">How we earn trust</div>
+      <h2 style="max-width:22ch;">Trust is earned in writing, not in slogans.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">No badges, no inflated numbers, no review aggregates we can't stand behind — just the way we actually work.</p>
+
+      <div class="trust-grid">
+        <div class="trust-card"><div class="k">01</div><h4>Review first</h4><p>We look at the property properly before either side commits to anything.</p></div>
+        <div class="trust-card"><div class="k">02</div><h4>Written scope before sign-up</h4><p>What we'll do, how we charge, and what we won't promise — in writing, before you sign.</p></div>
+        <div class="trust-card"><div class="k">03</div><h4>No income guarantees</h4><p>Honest ranges based on the property and the area, never headline numbers we can't stand behind.</p></div>
+        <div class="trust-card"><div class="k">04</div><h4>Reporting on a cadence</h4><p>You see bookings, performance and the practical side, not just when something breaks.</p></div>
+        <div class="trust-card wide"><div class="k">Your home, protected</div><h4>Screened guests. Deposits. Inspections.</h4><p>Every guest is ID-verified and screened before booking, deposits are held where appropriate, and the property is checked between stays. Anything that needs fixing is coordinated by us and shows up in your report.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">The difference</div>
+      <h2 style="max-width:16ch;">Where your time actually goes.</h2>
+
+      <div class="compare">
+        <div class="compare-col you">
+          <h3>Running it yourself</h3>
+          <div class="compare-row"><span class="k">Pricing</span><span class="v">Set and forget</span></div>
+          <div class="compare-row"><span class="k">Guest messages</span><span class="v">Yours, at all hours</span></div>
+          <div class="compare-row"><span class="k">Cleaning &amp; linen</span><span class="v">You coordinate</span></div>
+          <div class="compare-row"><span class="k">Maintenance</span><span class="v">You chase it</span></div>
+          <div class="compare-row"><span class="k">Reporting</span><span class="v">You build the picture</span></div>
+        </div>
+        <div class="compare-col us">
+          <h3>With Silver Wolf</h3>
+          <div class="compare-row"><span class="k">Pricing</span><span class="v">Reviewed against demand</span></div>
+          <div class="compare-row"><span class="k">Guest messages</span><span class="v">Handled, 7 days a week</span></div>
+          <div class="compare-row"><span class="k">Cleaning &amp; linen</span><span class="v">Coordinated for you</span></div>
+          <div class="compare-row"><span class="k">Maintenance</span><span class="v">Tracked and fixed</span></div>
+          <div class="compare-row"><span class="k">Reporting</span><span class="v">Monthly owner statement</span></div>
+        </div>
+      </div>
+      <p style="text-align:center;margin-top:34px;">
+        <a href="#management" class="btn btn-primary">See how management works →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="properties">
+    <div class="wrap">
+      <div class="eyebrow">The homes we run</div>
+      <h2>Built for these properties.</h2>
+      <div class="gallery">
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-apt-modern-CbsyViJ0.webp" alt="Modern apartment living space"><div class="gallery-cap">City-centre apartment</div></div>
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-bedroom-townhouse-DJvx5iOf.webp" alt="Townhouse bedroom interior"><div class="gallery-cap">Townhouse bedroom</div></div>
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-semi-exterior-BewwAoBe.webp" alt="Suburban semi-detached house exterior"><div class="gallery-cap">Suburban semi</div></div>
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-living-newbuild-TCJ7LvNH.webp" alt="New-build living space interior"><div class="gallery-cap">New-build living space</div></div>
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-cottage-interior-CI3cWVqh.webp" alt="Country cottage interior"><div class="gallery-cap">Country cottage</div></div>
+        <div class="gallery-item"><img src="https://hostahome.com/assets/gallery-living-bright-BDeo9YAW.webp" alt="Bright, well-styled living space"><div class="gallery-cap">Bright living space</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section id="locations" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">Where we work</div>
+      <h2>Selected places across the US.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">We focus where well-run short-let genuinely performs, and where local rules let us run it properly.</p>
+      <div class="loc-grid">
+        <div class="loc-card"><h3>New York</h3><p>Manhattan, Brooklyn and Greater New York short-let demand, across selected areas.</p><a href="#" class="btn-ghost">View New York</a></div>
+        <div class="loc-card"><h3>Austin</h3><p>Downtown, South Congress and surrounding short-let demand.</p><a href="#" class="btn-ghost">View Austin</a></div>
+        <div class="loc-card"><h3>Hudson Valley</h3><p>Hudson, Beacon, Cold Spring and Rhinebeck corridors.</p><a href="#" class="btn-ghost">View Hudson Valley</a></div>
+      </div>
+      <p style="margin-top:26px;"><a href="#locations" class="btn btn-outline">See all locations</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="eyebrow">Landlord questions</div>
+      <h2 style="max-width:20ch;">What owners usually want to know.</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How much could my property earn as a short-let? <span class="plus">+</span></div>
+          <div class="faq-a"><p>It depends on the property, location, seasonality, guest demand and running costs. We start with a property review so we can give you a realistic view rather than a generic ZIP code estimate.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you guarantee income? <span class="plus">+</span></div>
+          <div class="faq-a"><p>No. Short-let income depends on demand, pricing, availability, property quality and local rules. We're straight about what's likely, not promises.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do I need permission to short-let? <span class="plus">+</span></div>
+          <div class="faq-a"><p>You may need to check your lease, HOA, mortgage, insurance, building rules, zoning or local permit requirements. We'll help you think it through, but this isn't legal advice.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you handle cleaning and maintenance? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Yes. Cleaning, linen, guest-readiness and maintenance coordination are all part of the day-to-day operation we manage.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Can I still use the property myself? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Yes. Owner stays can be blocked out in the calendar, subject to the management agreement and existing bookings.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Which platforms do you list on? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Suitable properties are listed across 14+ booking platforms including Airbnb, Booking.com, Vrbo and Expedia, synced through one central calendar so double bookings can't happen.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What do you charge? <span class="plus">+</span></div>
+          <div class="faq-a"><p>20% on a one-month rolling Flex plan, 18% on a six-month Performance plan, or 15% on our 12-month Partner plan. There's no markup on top, so the fee we quote is the fee you pay.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What if a guest damages my property? <span class="plus">+</span></div>
+          <div class="faq-a"><p>Guests are screened and ID-verified before they book, deposits are held where appropriate, and we inspect the property between stays. If something does go wrong, we coordinate the fix and keep you informed.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTECTION -->
+  <section style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">Your property, protected</div>
+      <h2>Your property, protected.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">Three measures we take on every stay to reduce and manage risk.</p>
+      <div class="protect-grid">
+        <div class="protect-card"><h4>Guests screened &amp; ID-checked</h4><p>Every guest is reviewed and ID-checked before a booking is confirmed, so you know who's staying.</p></div>
+        <div class="protect-card"><h4>Deposit held on every stay</h4><p>A deposit of up to $500 is held from every guest, used where needed if something is damaged.</p></div>
+        <div class="protect-card"><h4>Inspected between stays</h4><p>The property is checked between stays so issues are spotted quickly and handled, not left to drift.</p></div>
+      </div>
+      <p style="font-size:13px;color:var(--ink-soft);margin-top:20px;">These measures reduce and help manage risk. Your own suitable property insurance remains important.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS TEASER -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="eyebrow">In their words</div>
+      <h2>What owners say.</h2>
+      <p style="color:var(--ink-soft);max-width:60ch;">We'd rather put you in touch with a real, attributable owner reference than decorate this page with anonymous quotes. Ask during your property review and we'll arrange it.</p>
+      <div class="reviews-box">
+        <div class="review-stats">
+          <div>4.87 <span>Airbnb</span></div>
+          <div>5.0 <span>Google</span></div>
+          <div>250+ <span>reviews</span></div>
+          <div>Guest favourite <span>Airbnb</span></div>
+        </div>
+        <a class="staa-badge" href="https://www.vrma.org" target="_blank" rel="noopener">
+          <img src="https://hostahome.com/assets/staa-member-reversed-BOrBRbuH.png" alt="Member of the Vacation Rental Management Association" style="filter:invert(1) grayscale(1) opacity(.75);">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="contact">
+    <div class="wrap final-cta">
+      <div class="eyebrow" style="justify-content:center;">Start here</div>
+      <h2>One honest review. Then a quietly managed operation.</h2>
+      <p style="color:var(--ink-soft);">Share the basics and we'll look at the property, the area and the practical way to run it. No income guarantees, no upfront sell.</p>
+      <a href="#home-review" class="btn btn-primary">Request a property review</a>
+      <div class="tags">
+        <span>Property-led</span>·<span>US landlords</span>·<span>No income guarantees</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <img src="assets/logo.png" alt="Silver Wolf Stays" class="footer-logo">
+        <p class="foot-tagline">Managed like an asset. Hosted like a home.</p>
+        <p class="foot-tagline">Premium short-let management for US owners — pricing, listing, guests, cleaning and reporting, run by one team.</p>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">For Owners</div>
+        <a href="#management">Management</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#home-review">Property Income Review</a>
+        <a href="#">Owner Login</a>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">For Guests</div>
+        <a href="#properties">Browse Properties</a>
+        <a href="#">Book Direct</a>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">Company</div>
+        <a href="#">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#locations">Locations</a>
+        <a href="#">Resources</a>
+      </div>
+      <div class="foot-col">
+        <div class="foot-col-title">Legal</div>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Silver Wolf 2026. Demo clone for preview purposes only — not affiliated with Host A Home Management Limited.</span>
+      management@silverwolf.com
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
